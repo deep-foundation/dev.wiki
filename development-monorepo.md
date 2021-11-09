@@ -15,3 +15,5 @@
 4. run Deep.Case development environment in develop mode
 
 `npm run local`
+
+5. open Deep.Case application on server http://localhost:3007/
